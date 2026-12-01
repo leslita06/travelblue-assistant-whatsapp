@@ -125,7 +125,7 @@
         return bot('Bonsoir Madame Touré. C\u2019est noté pour <b>Lagune Énergie Conseil</b> : Paris du lundi 14 au vendredi 18 décembre, réunion le 15 à 9\u00a0h à La Défense.<div class="card-in">' + I('shield-check') + '<span>Votre politique voyage : <b>économique</b> sous 7\u00a0h de vol, premium au-delà ; hôtel 4 étoiles jusqu\u2019à <b>180 € la nuit</b>.</span></div>', id, 1600, 0);
       })
       .then(function () {
-        champ('pol', 'Économique sous 7\u00a0h<small>Hôtel 4 étoiles, 180 € max. la nuit</small>');
+        champ('pol', 'Économique sous 7\u00a0h<small>Hôtel 4 étoiles, 180 € TTC max. la nuit</small>');
         fil('Politique voyage Lagune Énergie Conseil appliquée');
         return choix(id, 'Voici trois vols qui vous posent à Paris avant la réunion du mardi. Prix aller-retour TTC.', 'Voir les vols', 'Vols Abidjan → Paris', [
           { t: 'AF 703 direct · Premium economy', s: 'Lun. 14/12 23\u00a0h\u00a035 → 7\u00a0h\u00a010 · 6\u00a0h\u00a035 de vol · 1 285 000 FCFA TTC' },
