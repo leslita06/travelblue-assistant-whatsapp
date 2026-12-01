@@ -122,7 +122,7 @@
         champ('ent', 'Lagune Énergie Conseil<small>Plateau · 60 salariés</small>');
         champ('mis', 'Paris, du 14 au 18/12<small>Réunion mar. 15/12 à 9\u00a0h, La Défense</small>');
         statut('En cours', '', 'hourglass');
-        return bot('Bonsoir Madame Touré. C\u2019est noté pour <b>Lagune Énergie Conseil</b> : Paris du lundi 14 au vendredi 18 décembre, réunion le 15 à 9\u00a0h à La Défense.<div class="card-in">' + I('shield-check') + '<span>Votre politique voyage : <b>économique</b> sous 7\u00a0h de vol, premium au-delà ; hôtel 4 étoiles jusqu\u2019à <b>180 € la nuit</b>.</span></div>', id, 1600, 0);
+        return bot('Bonsoir Madame Touré. C\u2019est noté pour <b>Lagune Énergie Conseil</b> : Paris du lundi 14 au vendredi 18 décembre, réunion le 15 à 9\u00a0h à La Défense.<div class="card-in">' + I('shield-check') + '<span>Votre politique voyage : <b>économique</b> sous 7\u00a0h de vol, premium au-delà ; hôtel 4 étoiles jusqu\u2019à <b>180 € TTC la nuit</b>.</span></div>', id, 1600, 0);
       })
       .then(function () {
         champ('pol', 'Économique sous 7\u00a0h<small>Hôtel 4 étoiles, 180 € TTC max. la nuit</small>');
