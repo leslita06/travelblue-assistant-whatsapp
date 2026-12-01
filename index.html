@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel Blue · Assistant voyage WhatsApp 24/7</title>
+<meta name="description" content="L'assistant WhatsApp de Travel Blue : demande du dimanche soir, devis, rebooking et visa, avec la fiche du dossier côté agence.">
+<link rel="icon" href="assets/img/symbole-navy.png">
+<link rel="stylesheet" href="assets/style.css?v=1">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="https://travelblue.fr" target="_blank" rel="noopener"><img src="assets/img/logo-blanc.png" alt="Travel Blue" width="138" height="65"></a>
+    <span class="tag"><i data-i="headset"></i>Assistance WhatsApp 24/7</span>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker"><i data-i="sparkles"></i>Assistant voyage d'affaires</p>
+    <h1>Votre agence répond sur WhatsApp, même le dimanche à 21 h 40.</h1>
+    <p class="lead">L'assistant reconnaît le voyageur et son entreprise, applique la politique voyage, prépare le devis et gère les imprévus. Le travel manager garde la main sur ce qui engage : l'émission, les écarts, les remboursements.</p>
+  </div>
+</section>
+
+<main class="wrap">
+  <nav class="scen" id="scen" aria-label="Conversations">
+    <button data-s="demande" class="on"><i data-i="plane-takeoff"></i><span><b>Demande du dimanche soir</b><small>Mme Touré · mission à Paris</small></span></button>
+    <button data-s="rebooking"><i data-i="rotate-ccw"></i><span><b>Rebooking du vendredi</b><small>Retour retardé de 6 h</small></span></button>
+    <button data-s="visa"><i data-i="mic"></i><span><b>Note vocale visa Chine</b><small>Banco Logistique</small></span></button>
+  </nav>
+
+  <div class="stage">
+    <div class="phone-col">
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="sbar"><span id="sb-h">21:40</span><span class="sb-r"><i data-i="smartphone"></i>4G</span></div>
+        <div class="wa-head">
+          <i data-i="arrow-left" class="back"></i>
+          <span class="av"><img src="assets/img/symbole-blanc.png" alt=""></span>
+          <span class="who"><b>Travel Blue <i data-i="circle-check" class="vb"></i></b><small id="wa-st">en ligne</small></span>
+          <i data-i="video"></i><i data-i="phone"></i><i data-i="ellipsis-vertical"></i>
+        </div>
+        <div class="chat" id="chat" aria-live="polite"></div>
+        <div class="sheet" id="sheet" hidden>
+          <div class="sheet-card">
+            <div class="sheet-h"><i data-i="x"></i><b id="sheet-t">Options</b></div>
+            <div class="sheet-l" id="sheet-l"></div>
+            <div class="sheet-f"><span id="sheet-send">Envoyer</span></div>
+          </div>
+        </div>
+        <div class="wa-foot">
+          <span class="inp"><i data-i="smile"></i><span>Message</span><i data-i="paperclip"></i><i data-i="camera"></i></span>
+          <span class="mic"><i data-i="mic"></i></span>
+        </div>
+      </div>
+      <button class="replay" id="replay"><i data-i="rotate-ccw"></i>Rejouer la conversation</button>
+    </div>
+
+    <aside class="agence" aria-label="Côté agence">
+      <div class="ag-h">
+        <span class="ag-t"><i data-i="monitor"></i>Côté agence</span>
+        <span class="ag-clock"><i data-i="clock"></i><span id="ag-h">dim. 6/12 · 21:40</span></span>
+      </div>
+      <div class="ag-card">
+        <div class="ag-top">
+          <div>
+            <p class="ag-ref" id="ag-ref">Dossier TB-D-2026-1206</p>
+            <h2 id="ag-titre">Mission Paris · Mme Aïssata Touré</h2>
+          </div>
+          <span class="pill" id="ag-pill"><i data-i="bell"></i><span>Nouvelle demande</span></span>
+        </div>
+        <dl class="fiche" id="fiche"></dl>
+      </div>
+      <div class="ag-card">
+        <p class="ag-sub"><i data-i="history"></i>Fil du dossier</p>
+        <ol class="tl" id="tl"></ol>
+      </div>
+      <div class="ag-card tmg" id="tm" hidden>
+        <i data-i="user"></i>
+        <div><b id="tm-t">Travel manager prévenu</b><p id="tm-p"></p></div>
+      </div>
+    </aside>
+  </div>
+
+  <section class="feats">
+    <div class="feat"><i data-i="book-user"></i><h3>Il connaît vos voyageurs</h3><p>Entreprise, politique voyage, préférences et pièces d'identité : rien n'est redemandé.</p></div>
+    <div class="feat"><i data-i="list"></i><h3>Des choix, pas des pavés</h3><p>Vols et hôtels proposés en liste, avec le prix TTC et une ligne « Autre » toujours possible.</p></div>
+    <div class="feat"><i data-i="triangle-alert"></i><h3>Il prévient avant vous</h3><p>Retard, annulation, visa à renouveler : le voyageur est alerté avec deux options prêtes.</p></div>
+    <div class="feat"><i data-i="shield-check"></i><h3>L'agence garde la main</h3><p>Émission, écart à la politique et geste commercial passent par le travel manager.</p></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <img src="assets/img/symbole-navy.png" alt="" width="22" height="20">
+    <span>Travel Blue · Agence de voyage d'affaires · Abidjan</span>
+    <span class="ex">Données d'exemple</span>
+  </div>
+</footer>
+<script src="assets/icons.js?v=1"></script>
+<script src="assets/app.js?v=1"></script>
+</body>
+</html>
